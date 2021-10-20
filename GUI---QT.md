@@ -1,5 +1,15 @@
 # QT
-Hemos utilizado la herramienta gráfica QT para realizar una interfaz de usuario donde se podra acceder a ambos métodos de organización de archivos.
+Utilizamos la herramienta gráfica QT en lenguaje C++ para realizar una interfaz donde el usuario puede realizar una consulta y elegir uno entre los métodos de organización de archivos SequentialFile e IndexHash.
+
+## Código clase GUI
+En esta parte encontramos el código principal de la ventana que muestra nuestra GUI, Creamos una clase que hereda de una clase predefinida de Qt "QMainWindow", a la cual le agregamos el modelo QStandarItemModel, para poder mostrar nuestros datos en formato de tabla, un string para definir el método a utilizar y una sección de Private Slots en la cual tenemos las funciones de nuestra clase. Estas funciones incluyen tanto las acciones a realizar al oprimir los botones como las funciones para operaciones internas.
+![](https://cdn.discordapp.com/attachments/900153196129955860/900309135969636382/unknown.png)
+
+## Métodos clase GUI
+En esta sección implementamos los métodos que va a poseer nuestra interfaz. Asignamos al modelo previamente definido las tablas disponibles y conectamos cada uno de los botones a una función en específico.
+![](https://cdn.discordapp.com/attachments/900153196129955860/900310817898106920/unknown.png)
+
+## 
 
 ## Ventana principal
 Como se puede observar en la imagen de abajo, tenemos nuestra ventana principal de usuario que contiene tres secciones las tablas disponibles, la caja de entrada para el query principal, los botones correspondientes para las funciones y el espacio donde se mostraran nuestros ```datafile.dat```.
