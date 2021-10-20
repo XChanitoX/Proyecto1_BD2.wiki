@@ -72,3 +72,19 @@ def w():
             data = random_input(size[i])
             csvwriter.writerows(data)
 ```
+
+## Tiempos en microsegundos Sequential Insert
+
+![](https://cdn.discordapp.com/attachments/900153196129955860/900515452986470474/seq_insert.png)
+
+## Tiempos en microsegundos Sequential Search
+
+![](https://cdn.discordapp.com/attachments/900153196129955860/900515518275014676/seq_search.png)
+
+## Tiempos en microsegundos Sequential RangeSearch
+
+![](https://cdn.discordapp.com/attachments/900153196129955860/900515477485412432/seq_range_search.png)
+
+## Tiempos en microsegundos Sequential Remove
+
+![](https://cdn.discordapp.com/attachments/900153196129955860/900515493260169296/seq_remove.png)
