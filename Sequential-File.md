@@ -27,6 +27,12 @@ Para la implementación de la siguiente función se siguio el siguiente "train o
 - Consiguientemente, revisamos el estado de los archivos eliminados que se encuentran guardados en el archivo de datos ```datafile.dat```, en caso sea falso se debe utilizar busqueda bineria. De caso contrario se utiliza la busqueda secuencial para encontrar el registro nuevo al que apuntaría.
 
 - Por último, procedemos a actualizar los atributos ```int nextDel``` y ```char ref``` del registro en función del nuevo registro a insertar y del registro nuevo a ser apuntado. Cabe recordar que todas las actualizaciones de los atributos de un registro se debe escribir  otra vez en su archivo correspondiente. Para ello se tiene que analizar dos posibles casos:
-	- En primer lugar, intentamos insertar un registro con una llave menor al primer registro por lo que se debe actualizar la información de la posición y referencia
+    - Por un lado, cuando intentamos insertar un registro que posee una llave menor a la del primer registro almacenado en el archivo ```datafile.dat``` se debe actualizar los campos de utilidad del primer registro para ser escrito en el archivo ```auxfile.dat```.
 
-- 
+    - Por otra parte, vendria a ser cuando tenemos un archivo con todos los registros con su estado de eliminación ```true```. En este, caso el nuevo registro a ser insertado pasa a ser el HEAD del ```datafile.dat``` escribiendo su posición y referencia en el mismo y el registro se almacena en el auxiliar.
+
+## Busqueda de registros
+```c++
+void search(Key key);
+```
+
