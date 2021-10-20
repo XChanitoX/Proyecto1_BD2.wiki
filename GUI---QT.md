@@ -11,7 +11,11 @@ En esta sección implementamos los métodos que va a poseer nuestra interfaz. As
 
 ![](https://cdn.discordapp.com/attachments/900153196129955860/900310817898106920/unknown.png)
 
-## 
+## Parseando la consulta
+En esta función obtenemos lo que el usuario ingresó en el Cuadro de texto y lo convertimos en substring los cuales se separan por cada salto de línea. Estos nuevos substrings se almacenan en un vector de strings, el cual solo tendrá 3 elementos ya que el formato que hemos seguido para la consulta es el siguiente.
+
+
+![](https://cdn.discordapp.com/attachments/900153196129955860/900311820072534036/unknown.png)
 
 ## Ventana principal
 Como se puede observar en la imagen de abajo, tenemos nuestra ventana principal de usuario que contiene tres secciones las tablas disponibles, la caja de entrada para el query principal, los botones correspondientes para las funciones y el espacio donde se mostraran nuestros ```datafile.dat```.
