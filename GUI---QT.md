@@ -3,10 +3,12 @@ Utilizamos la herramienta gráfica QT en lenguaje C++ para realizar una interfaz
 
 ## Código clase GUI
 En esta parte encontramos el código principal de la ventana que muestra nuestra GUI, Creamos una clase que hereda de una clase predefinida de Qt "QMainWindow", a la cual le agregamos el modelo QStandarItemModel, para poder mostrar nuestros datos en formato de tabla, un string para definir el método a utilizar y una sección de Private Slots en la cual tenemos las funciones de nuestra clase. Estas funciones incluyen tanto las acciones a realizar al oprimir los botones como las funciones para operaciones internas.
+
 ![](https://cdn.discordapp.com/attachments/900153196129955860/900309135969636382/unknown.png)
 
 ## Métodos clase GUI
 En esta sección implementamos los métodos que va a poseer nuestra interfaz. Asignamos al modelo previamente definido las tablas disponibles y conectamos cada uno de los botones a una función en específico.
+
 ![](https://cdn.discordapp.com/attachments/900153196129955860/900310817898106920/unknown.png)
 
 ## 
