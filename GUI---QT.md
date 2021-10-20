@@ -12,8 +12,7 @@ En esta sección implementamos los métodos que va a poseer nuestra interfaz. As
 ![](https://cdn.discordapp.com/attachments/900153196129955860/900310817898106920/unknown.png)
 
 ## Parseando la consulta
-En esta función obtenemos lo que el usuario ingresó en el Cuadro de texto y lo convertimos en substring los cuales se separan por cada salto de línea. Estos nuevos substrings se almacenan en un vector de strings, el cual solo tendrá 3 elementos ya que el formato que hemos seguido para la consulta es el siguiente.
-
+En esta función obtenemos lo que el usuario ingresó en el Cuadro de texto y lo convertimos en substring los cuales se separan por cada salto de línea. Estos nuevos substrings se almacenan en un vector de strings, el cual solo tendrá 3 elementos ya que el formato que hemos seguido para la consulta es de esa forma. Con la primera línea obtenemos el fileName para poder leer el CSV deaseado. Luego creamos un vector de vectores string el cual va a recibir cada uno de los datos por separado del CSV, agregandolo a un objeto RecordEdu y haciendo un push_back al vector<RegistroEdu> registros.
 
 ![](https://cdn.discordapp.com/attachments/900153196129955860/900311820072534036/unknown.png)
 
