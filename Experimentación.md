@@ -30,9 +30,9 @@ En este caso tenemos la tabla original que cuenta con un total de 400 registros,
 
 ```python
 size = [100,500,1000,5000,10000]
-header = {'ID', 'gender', 'NationalITy', 'PlaceOfBirth', 'StageID', 'SectionID', 'Topic', 'Semester', 'Relation', 'raisedhands',
+header = ['ID', 'gender', 'NationalITy', 'PlaceOfBirth', 'StageID', 'SectionID', 'Topic', 'Semester', 'Relation', 'raisedhands',
           'VisITedResources', 'AnnouncementsView', 'Discussion', 'ParentAnsweringSurvey', 'ParentschoolSatisfaction',
-          'StudentAbsenceDays', 'Class'}
+          'StudentAbsenceDays', 'Class']
 
 gender = {0: 'M', 1: 'F'}
 NationalITy = {0: 'KW', 1: 'lebanon', 2: 'Egypt', 3: 'SaudiArabia', 4: 'USA',
@@ -57,10 +57,9 @@ def random_input(n):
     rows = []
     for i in range(n):
         v = randint(0, 10)
-        row = [gender[v % 2], NationalITy[v % 10], PlaceOfBirth[v % 10], StageID[v % 3], GradeID[v % 15], SectionID[v % 5], Topic[v % 6], Semester[v % 2], Relation[v % 3], str(randint(
+        row = [str(i+1),gender[v % 2], NationalITy[v % 10], PlaceOfBirth[v % 10], StageID[v % 3], GradeID[v % 15], SectionID[v % 5], Topic[v % 6], Semester[v % 2], Relation[v % 3], str(randint(
             0, 99)), str(randint(0, 99)), str(randint(0, 99)), str(randint(0, 99)), parentAnsweringSurvey[v % 2], parentschoolSatisfaction[v % 2], StudentAbsenceDays[v % 2], clase[v % 3]]
         rows.append(row)
-    print(rows)
     return rows
 
 
@@ -71,6 +70,5 @@ def w():
             csvwriter = csv.writer(csvfile)
             csvwriter.writerow(header)
             data = random_input(size[i])
-            print(data)
             csvwriter.writerows(data)
 ```
