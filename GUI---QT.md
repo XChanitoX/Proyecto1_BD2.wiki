@@ -12,6 +12,7 @@ En este caso, insertamos en el query a obtener que viene a ser ```INSER INTO TAB
 
 ![](https://media.discordapp.net/attachments/900153196129955860/900275350913810513/unknown.png?width=582&height=459)
 
+### CRUD
 Una vez presionado el boton de enviar, se cargara la tabla con todos los registros guardados, los registrados mostrados son cargados con el método elegido y del archivo de donde se inserto la tabla inicialmente.
 
 ![](https://media.discordapp.net/attachments/900153196129955860/900275439099072582/unknown.png?width=583&height=459)
@@ -24,4 +25,10 @@ A su vez, podemos realizar la función de busqueda secuencial dónde insertaremo
 
 ![](https://media.discordapp.net/attachments/900153196129955860/900276151853912085/unknown.png?width=583&height=459)
 
+Además, podemos realizar la busqueda por rango de la misma forma llenando el campo de texto que se encuentra encima del botón dónde el mismo recibira dos llaves primarios de la tabla(```GradeID```) separados por una coma. Una vez accionado el botón se mostraran los registros que se encuentren en el rango dado en la tabla inferior.
 
+![](https://media.discordapp.net/attachments/900153196129955860/900276471745089586/unknown.png?width=582&height=459)
+
+Por último, tenemos la función de eliminar que recibira, en el campo de texto que se encuentra encima del botón, la llave primaria de la tabla (```GradeID```) y el registro o primer registro encontrado con la misma sera eliminado. Finalmente como en las demás funciones, la tabla se actualizara con los cambios realizados.
+
+![](https://media.discordapp.net/attachments/900153196129955860/900276667463909376/unknown.png?width=584&height=459)
