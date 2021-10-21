@@ -3,7 +3,7 @@ Para la construcción del **Extendible Hashing** se implementó con la idea de u
 
 # Descripcion del Codigo 
 Para la implementación de este método de organización de archivos se han utilizado las siguientes clases:
-* _class_ Bucket
+* _class Bucket_
 * _class_ FreeList
 * _class_ ExtendibleHash
 
