@@ -5,5 +5,6 @@ Para la construcción del **Extendible Hashing** se implementó con la idea de u
 # Descripcion del Codigo 
 
 ### Metodos
+```void insert(Record record);```
 
 ### Complejidad
