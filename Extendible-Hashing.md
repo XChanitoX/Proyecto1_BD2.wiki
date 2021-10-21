@@ -19,8 +19,22 @@ Un bucket generalmente corresponde a un bloque de memoria en donde se almacena u
 ```int count```: Este es un contador para saber la cantidad de registros guardos en el arreglo.
 
 ### Metodos
+
+Veremos los métodos más resaltantes de esta clase.
+
 ```
-void insert(Record record);
+void addRecord(Record record)
 ```
+En este método agregamos un registro al bucket.Si el contador es menor que el factor de bloque, entonces se añade al array de registros. Sino se lanza una excepción.
+
+```
+static bool compareRecords(const Record& recordA,const Record& recordB)
+```
+Este método estático se implementó para comparar dos registros según su key que usaremos para ordenar los registros. Asimismo es importante en búsqueda por rangos.
+
+```
+vector<Record> getAllDifferentRecords(Key key)
+```
+Este vector obtiene todos los registros diferentes.
 
 ### Complejidad
