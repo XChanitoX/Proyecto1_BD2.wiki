@@ -35,6 +35,29 @@ Este método estático se implementó para comparar dos registros según su key 
 ```
 vector<Record> getAllDifferentRecords(Key key)
 ```
-Este vector obtiene todos los registros diferentes.
+Este vector obtiene todos los registros diferentes a un _key_ dado como argumento.
+
+## Class FreeList _<class Record, class Key>_
+
+Un FreeList es una técnica utilizada en un esquema para asignación de memoria dinámica. Su objetivo es conectar regiones de memoria no asignadas o eilimanada en un linkedlist. Se utilizará la estrategia LIFO para reducir la complejidad de la eliminación e inserción.
+
+### Métodos
+
+```
+int length()
+```
+Este método tiene la función de devolver la cantidad de registros que hay en un archivo.
+
+```
+vector scanAll()
+```
+
+```
+addRecord()
+```
+
+```
+
+```
 
 ### Complejidad
