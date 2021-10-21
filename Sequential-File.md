@@ -33,6 +33,22 @@ Para la implementación de la siguiente función se siguio el siguiente "train o
 
 ## Busqueda de registros
 ```c++
-void search(Key key);
+vector<Record> search(Key key);
 ```
+- Primero realizamos una busqueda secuencial con la llave dada a través de la función ```sequential_search``` que te retorna un par de Registros con el registro actual (key) y el que apunta al mencionado anteriormente.  En el caso del que el registro en busqueda no se encuentre en el ```datafile.dat``` procedemos a realizar el salto entre archivos utilizando la posición lógica de cada registro. Finalmente, retornamos el registro en cuestión.
+### Busqueda de registros por rango
+```c++
+vector<Record> search_per_range(Key start, Key end);
+```
+- Al igual que la busqueda de un registro, realizamos en un inicio una busqueda secuencial que nos retorna un par de registros, el de llav  e ```start``` con el registro encontra y el que apunta a este, donde encontramos el limite inferior de la busqueda. 
+- Luego, recorremos los registros realizando saltos entre los archivos ```datafile.dat``` y ```auxfile.dat``` verificando si los encontrados pertenecen al intervalo. En estas busquedas, utilizamos la posición lógica de cada registro, pero en la lectura se usa la física.
+- Se retorna un vector de registros con los registros encontrados en el rango dado.
 
+## Eliminación de registros
+```c++
+void remove_record(Key key);
+```
+- En primer lugar, revisamos si existen registros con el valor de eliminación en ```true``` de caso contrario, se sale de la función.
+- En consiguiente, realizamos una busqueda a la llave dada con la finalidad de revisar si el registro a eliminar existe. Si existe, ubicamos el registro que apunta al que se desea eliminar. En caso este sea el primero, reescribimo el registro con el que apunta a este.
+- Por otra parte, una vez realizada la actualización del valor de eliminación del registro a eliminar, procedemos a actualizar los atributos del mismo ```nextDel = -1``` y ```ref = INVALID```.
+- Todas las actualizaciones realizadas a los archivos correspondientes deben ser escritas respectivamente.
