@@ -7,10 +7,10 @@ Para la implementación de esta estructura de indexación se han utilizado las s
 * _class FreeList_
 * _class ExtendibleHash_
 
-## class Bucket _<class Record, class Key>_
+## Class Bucket _<class Record, class Key>_
 Un bucket generalmente corresponde a un bloque de memoria en donde se almacena uno o más registros. Los datos para la extructura de indexación en archivos Hash-based Index se almacenarán en los Buckets que tendrá un factor de bloque = 0.
 
-###Atributos
+### Atributos
 
 ```Record arrayRecords[BLOCKFACTOR]```: En este arreglo de registros se guardarán todos los datos y tendrá una longitud máxima que se define en el _factor de bloque_.
 
